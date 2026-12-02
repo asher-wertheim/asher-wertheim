@@ -12,7 +12,7 @@ A shared budget app for couples. Both partners log expenses in seconds and see o
 `TypeScript` `React` `Supabase` `PWA` `Vitest` `Playwright`
 
 ### [Ka-Ching!](https://github.com/asher-wertheim/Ka-Ching) · [Live demo](https://ka-ching-demo.vercel.app/)
-The Hebrew expense app my partner and I use every day. Log an expense in seconds, snap a receipt and let Claude fill the form, and see what is left this cycle. It works offline and syncs to a Google Sheet through Google Apps Script. The source is private because it runs our real budget. The repo is a showcase with screenshots and a live demo.
+A Hebrew expense app for two people. Log an expense in seconds, snap a receipt and let Claude fill the form, and see what is left this cycle. It works offline and syncs to a Google Sheet through Google Apps Script. The source is private. The repo is a showcase with screenshots and a live demo.
 
 `TypeScript` `React` `PWA` `IndexedDB` `Google Apps Script` `Claude API`
 
