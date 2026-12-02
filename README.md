@@ -11,6 +11,11 @@ A shared budget app for couples. Both partners log expenses in seconds and see o
 
 `TypeScript` `React` `Supabase` `PWA` `Vitest` `Playwright`
 
+### [Ka-Ching!](https://github.com/asher-wertheim/Ka-Ching) · [Live demo](https://ka-ching-demo.vercel.app/)
+The Hebrew expense app my partner and I use every day. Log an expense in seconds, snap a receipt and let Claude fill the form, and see what is left this cycle. It works offline and syncs to a Google Sheet through Google Apps Script. The source is private because it runs our real budget. The repo is a showcase with screenshots and a live demo.
+
+`TypeScript` `React` `PWA` `IndexedDB` `Google Apps Script` `Claude API`
+
 ### [SnipKeep](https://github.com/asher-wertheim/SnipKeep) · [Download](https://github.com/asher-wertheim/SnipKeep/releases/latest)
 A small Windows app that saves every Win+Shift+S and Print Screen screenshot to a folder you pick, like macOS. It grew from a PowerShell script into a polished app with its own installer, light and dark themes, a mascot and 1,036 dad jokes written by an AI that knows they are not great. Your screenshots never leave your PC.
 
