@@ -11,6 +11,11 @@ A shared budget app for couples. Both partners log expenses in seconds and see o
 
 `TypeScript` `React` `Supabase` `PWA` `Vitest` `Playwright`
 
+### [SnipKeep](https://github.com/asher-wertheim/SnipKeep) · [Download](https://github.com/asher-wertheim/SnipKeep/releases/latest)
+A small Windows app that saves every Win+Shift+S and Print Screen screenshot to a folder you pick, like macOS. It grew from a PowerShell script into a polished app with its own installer, light and dark themes, a mascot and 1,036 dad jokes written by an AI that knows they are not great. Your screenshots never leave your PC.
+
+`C#` `WPF` `.NET Framework` `GitHub Actions`
+
 ### [PDFusion](https://github.com/asher-wertheim/PDFusion) · [Live app](https://pdfusion-tools.netlify.app)
 Free PDF tools: merge, split, compress, convert, watermark and protect. Every file is processed in your browser, so nothing gets uploaded.
 
